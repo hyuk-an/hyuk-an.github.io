@@ -1,5 +1,95 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><title>Hyuk An</title>
-<meta http-equiv="refresh" content="0; url=index.html#research">
-<link rel="canonical" href="index.html#research"></head>
-<body><p><a href="index.html#research">Hyuk An — Research</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research | Hyuk An</title>
+<meta name="description" content="Hyuk An, Research Associate at the Korea Development Institute. Applied macroeconomics and monetary policy.">
+<meta property="og:title" content="Hyuk An">
+<meta property="og:description" content="Research Associate, Korea Development Institute. Applied macroeconomics and monetary policy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hyuk-an.github.io/">
+<meta property="og:image" content="https://hyuk-an.github.io/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=20261212r">
+</head>
+<body>
+
+<header class="top">
+  <nav>
+    <a href="index.html">Home</a><span>&middot;</span>
+    <a href="Hyuk_An_CV.pdf?v=20261212" target="_blank" rel="noopener">CV</a><span>&middot;</span>
+    <a href="research.html" class="on">Research</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section id="research" class="page">
+    <h2>Publications</h2>
+
+    <article class="card">
+      <h3><a href="https://doi.org/10.1016/j.econlet.2026.113345" target="_blank" rel="noopener">Perceived Central Bank Partisanship and the Anchoring of Inflation Expectations</a></h3>
+      <p class="by">with <a href="https://changkeunlee.super.site/" target="_blank" rel="noopener">Changkeun Lee</a> and Soomin Lim</p>
+      <p class="venue"><em>Economics Letters</em>, 270, 113345, 2027</p>
+    </article>
+
+    <article class="card">
+      <h3><a href="https://doi.org/10.36354/KJIO.33.4.1" target="_blank" rel="noopener">A Comparison of Korean and EU Competition Law on the Regulation of Information Exchange</a></h3>
+      <p class="by">with Hyeonjin Chon and Jeong Yeol Kim</p>
+      <p class="venue"><em>The Korean Journal of Industrial Organization</em>, 33(4), 2025 (in Korean)</p>
+    </article>
+
+    <h2>Working Papers</h2>
+
+    <article class="card">
+      <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7735559" target="_blank" rel="noopener">How the FOMC Weighs Its Dual Mandate</a></h3>
+      <p class="venue">Revise and resubmit, <em>Economic Modelling</em></p>
+      <div class="row">
+        <button class="tag ab">Abstract</button>
+      </div>
+      <p class="abstract">We estimate the weight on unemployment relative to inflation in the Federal Reserve’s quadratic loss function over 2012–2020. Large language models count the negative and positive words in each member’s remarks in the FOMC transcripts. Taking net negativity as a proxy proportional to the loss, we regress it on the Tealbook forecasts. The results show that the FOMC places greater weight on the inflation gap than on the unemployment gap. A weight recovered from the observed federal funds rate target, using the FOMC’s projections in the Summary of Economic Projections together with the Board’s own models, EDO and LINVER, is consistent with the transcript estimate.</p>
+    </article>
+
+    <article class="card">
+      <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6940898" target="_blank" rel="noopener">Simulating Analyst Forecast Behavior using LLMs</a></h3>
+      <p class="by">with <a href="https://sites.google.com/view/slee6" target="_blank" rel="noopener">Seohyun Lee</a></p>
+      <p class="venue">KDI School Working Paper No. 26-14</p>
+      <div class="row">
+        <button class="tag ab">Abstract</button>
+        <a class="tag" href="slides_llm_analyst_serc2026.pdf" target="_blank" rel="noopener">Slides</a>
+      </div>
+      <p class="abstract">We examine whether a commercial large language model (LLM) can match human analysts in numerical earnings per share (EPS) forecasting. Using 121,369 forecasts for 607 Korean listed firms over 2018–2025, we generate paired LLM forecasts utilizing only information publicly available as of the analyst forecast date, with external search disabled. Human analysts remain more accurate on average: median forecast errors are 1.9% of stock price for analysts and 2.3% for the LLM, implying that the LLM underperforms analysts by about 20%. The LLM outperforms consensus forecasts but remains less accurate than analysts’ prior forecasts. The analyst advantage is larger for loss-making, highly leveraged, and smaller firms, as well as for firms with greater analyst disagreement. Comparing model generations under identical prompts, GPT-5.4-nano closes 68% of the gap between GPT-4.1-nano and human analysts.</p>
+    </article>
+
+    <h2>Work in Progress</h2>
+
+    <article class="card">
+      <h3>The Bank of Japan’s Implicit Inflation Target at the Zero Lower Bound</h3>
+    </article>
+
+    <h2>Reports</h2>
+
+    <article class="card">
+      <h3><a href="https://www.kdi.re.kr/eng/research/monTrends" target="_blank" rel="noopener">KDI Monthly Economic Trends</a></h3>
+      <p class="venue">Construction investment section, from December 2026</p>
+    </article>
+  </section>
+
+
+
+  <footer>Last updated December 2026</footer>
+</main>
+
+<script>
+document.querySelectorAll('.ab').forEach(function(b){
+  b.addEventListener('click',function(){ b.closest('.card').classList.toggle('open'); });
+});
+</script>
+</body>
+</html>
