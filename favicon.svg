@@ -9,10 +9,10 @@
       <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#g)"/>
-  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#s)"/>
+  <rect x="1" y="7" width="62" height="50" rx="13" fill="url(#g)"/>
+  <rect x="1" y="7" width="62" height="50" rx="13" fill="url(#s)"/>
   <g fill="none" stroke="#f5f5f7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M15.5 43V21M29 43V21M15.5 32h13.5"/>
-    <path d="M35 43l7.75-22L50.5 43M38 35h9.5"/>
+    <path d="M13.5 43.5V22.5M27 43.5V22.5M13.5 33h13.5"/>
+    <path d="M34.5 43.5l7.75-21L50 43.5M37.4 36h9.7"/>
   </g>
 </svg>
