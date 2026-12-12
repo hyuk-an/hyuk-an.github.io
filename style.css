@@ -77,3 +77,6 @@ footer{border-top:1px solid var(--line); padding:26px 0 48px; color:#999; font-s
 .cvlink{position:absolute; background:none}
 .cvlink:hover{background:rgba(31,61,107,.08)}
 @media (max-width:860px){ .papers{padding:16px 8px; border-radius:6px} }
+.papers{background:none; padding:0 0 20px; border-radius:0}
+.paper{max-width:none; border:1px solid var(--line); box-shadow:0 16px 40px -28px rgba(20,35,60,.35)}
+@media (max-width:860px){ .papers{padding:0 0 12px} }
