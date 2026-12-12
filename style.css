@@ -80,3 +80,8 @@ footer{border-top:1px solid var(--line); padding:26px 0 48px; color:#999; font-s
 .papers{background:none; padding:0 0 20px; border-radius:0}
 .paper{max-width:none; border:1px solid var(--line); box-shadow:0 16px 40px -28px rgba(20,35,60,.35)}
 @media (max-width:860px){ .papers{padding:0 0 12px} }
+/* all-sans headings (12/12) */
+.top nav .brand,.intro h1,#research h2,.cvhead h2{font-family:Inter,-apple-system,"Segoe UI",Arial,sans-serif; letter-spacing:-.025em}
+.intro h1{font-weight:700; font-size:2.6rem}
+.top nav .brand{font-weight:600; font-size:1.05rem}
+#research h2,.cvhead h2{font-weight:700; font-size:1.45rem}
