@@ -98,3 +98,11 @@ body{background:var(--bg); border-top:4px solid var(--navy)}
 footer{border-top:1px solid var(--line)}
 .paper{border-color:#dcd7cd}
 .photo{box-shadow:none; border-radius:0}
+/* polish (12/12) */
+.intro p.contact{font-size:.92rem; color:var(--muted); margin-bottom:6px; display:flex; gap:10px; align-items:baseline}
+.intro p.contact i{width:14px; color:#9a958c; font-size:.85rem}
+.intro p.contact.gap{margin-top:26px}
+.card{position:relative; padding-right:80px}
+.card .yr{position:absolute; right:22px; top:19px; font-size:.85rem; color:#a09a90; font-variant-numeric:tabular-nums}
+.cvhead{justify-content:flex-end; margin-bottom:16px}
+@media (max-width:860px){ .card{padding-right:60px} .card .yr{right:14px} }
