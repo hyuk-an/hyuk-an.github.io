@@ -106,3 +106,7 @@ footer{border-top:1px solid var(--line)}
 .card .yr{position:absolute; right:22px; top:19px; font-size:.85rem; color:#a09a90; font-variant-numeric:tabular-nums}
 .cvhead{justify-content:flex-end; margin-bottom:16px}
 @media (max-width:860px){ .card{padding-right:60px} .card .yr{right:14px} }
+/* lighter, less yellow background (12/12) */
+:root{--bg:#f9f9f7; --line:#e6e6e2}
+.top{background:rgba(249,249,247,.82)}
+.paper{border-color:#dddcd8}
