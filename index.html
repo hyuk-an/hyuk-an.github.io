@@ -14,32 +14,37 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="style.css?v=20261123">
+<link rel="stylesheet" href="style.css?v=20261212r">
 </head>
 <body>
 
-<div class="layout">
+<header class="top">
+  <nav>
+    <a href="#home" class="on">Home</a><span>&middot;</span>
+    <a href="Hyuk_An_CV.pdf?v=20261212" target="_blank" rel="noopener">CV</a><span>&middot;</span>
+    <a href="#research">Research</a>
+  </nav>
+</header>
 
-<aside class="side">
-  <img class="photo" src="profile.jpg?v=20261212b" alt="Hyuk An" onerror="this.style.display='none'">
-  <h1>Hyuk An</h1>
-  <p class="role">Research Associate<br><span>Korea Development Institute</span></p>
-  <div class="actions">
-    <a class="pill primary" href="Hyuk_An_CV.pdf?v=20261212" target="_blank" rel="noopener">CV</a>
-    <a class="pill icon" href="https://scholar.google.com/citations?user=-hO5xycAAAAJ" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
-    <a class="pill icon" href="https://www.linkedin.com/in/hyuk-an/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-  </div>
-  <p class="mail"><a href="mailto:hyukan@kdi.re.kr">hyukan@kdi.re.kr</a></p>
-  <p class="addr"><a href="https://maps.google.com/?q=Korea+Development+Institute,+263+Namsejong-ro,+Sejong-si" target="_blank" rel="noopener">Room K471, 263 Namsejong-ro<br>Sejong 30149, Korea</a></p>
-</aside>
+<main class="wrap">
 
-<main class="main">
-
-  <section id="about">
-    <h2>About</h2>
-    <p class="lead">I am a Research Associate at the Korea Development Institute. My research interests are in applied macroeconomics and monetary policy.</p>
+  <section id="home" class="hero">
+    <img class="photo" src="profile.jpg?v=20261212r" alt="Hyuk An">
+    <div class="intro">
+      <h1>Hyuk An</h1>
+      <p>I am a Research Associate at the Korea Development Institute (KDI).</p>
+      <p>I received my Master of Public Policy from the KDI School of Public Policy and Management and my Bachelor of Economics from Korea University.</p>
+      <p class="gap">My research interests are in applied macroeconomics and monetary policy.</p>
+      <p>You can find my CV <a href="Hyuk_An_CV.pdf?v=20261212" target="_blank" rel="noopener">here</a>.</p>
+      <p class="gap">E-mail: <a href="mailto:hyukan@kdi.re.kr">hyukan@kdi.re.kr</a></p>
+      <p>Office: Room K471, Korea Development Institute, 263 Namsejong-ro, Sejong 30149, Korea</p>
+      <p class="links">
+        <a href="https://scholar.google.com/citations?user=-hO5xycAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
+        <a href="https://www.linkedin.com/in/hyuk-an/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      </p>
+    </div>
   </section>
 
   <section id="research">
@@ -95,7 +100,6 @@
 
   <footer>Last updated December 2026</footer>
 </main>
-</div>
 
 <script>
 document.querySelectorAll('.ab').forEach(function(b){
