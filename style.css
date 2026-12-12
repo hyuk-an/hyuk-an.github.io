@@ -97,3 +97,4 @@ body{background:var(--bg); border-top:4px solid var(--navy)}
 .tag{background:#e8eef7}
 footer{border-top:1px solid var(--line)}
 .paper{border-color:#dcd7cd}
+.photo{box-shadow:none; border-radius:0}
