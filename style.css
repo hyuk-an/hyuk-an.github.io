@@ -110,3 +110,8 @@ footer{border-top:1px solid var(--line)}
 :root{--bg:#f9f9f7; --line:#e6e6e2}
 .top{background:rgba(249,249,247,.82)}
 .paper{border-color:#dddcd8}
+/* cool blue-gray tint to match navy suit/tie (12/12) */
+:root{--bg:#f6f8fb; --line:#e3e7ee}
+.top{background:rgba(246,248,251,.82)}
+.paper{border-color:#d9dee7}
+.tag{background:#e6edf7}
